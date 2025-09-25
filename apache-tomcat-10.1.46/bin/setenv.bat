@@ -1,0 +1,1 @@
+set "JAVA_HOME=C:\Users\davsoljua\Documents\servidores_portables\jdk-25"

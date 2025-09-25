@@ -1,0 +1,1 @@
+2025/09/22 20:46:13 [error] 15936#15984: *1 CreateFile() "C:\Users\davsoljua\Documents\servidores_portables\nginx-1.29.1/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
